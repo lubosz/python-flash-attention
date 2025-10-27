@@ -13,6 +13,7 @@ depends=('python-einops' 'python-pytorch-rocm' 'python-triton')
 makedepends=('ninja' 'python-build' 'python-installer' 'python-packaging'
              'python-psutil' 'python-setuptools' 'python-wheel')
 optdepends=()
+install='python-flash-attention-rocm.install'
 source=("$_pkgname-$pkgver.tar.gz::https://github.com/HazyResearch/$_pkgname/archive/refs/tags/v$pkgver.tar.gz"
         '0001-setup.py-Add-DGLOG_USE_GLOG_EXPORT-flag.patch'
         '0002-setup.py-Remove-ninja-from-setup_requires.patch')
